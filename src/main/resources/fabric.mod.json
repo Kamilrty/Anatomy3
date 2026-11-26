@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "anatomy",
+  "version": "${version}",
+  "name": "Anatomy",
+  "description": "Вместо сердечек — части тела и органы. Кровотечения, швы, бинты, вырывание и пересадка органов.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.anatomy.AnatomyMod"],
+    "client": ["com.example.anatomy.client.AnatomyClient"]
+  },
+  "mixins": ["anatomy.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

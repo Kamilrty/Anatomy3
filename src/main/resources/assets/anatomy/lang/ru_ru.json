@@ -1,0 +1,13 @@
+{
+  "item.anatomy.brain": "Мозг",
+  "item.anatomy.eye": "Глаз",
+  "item.anatomy.heart": "Сердце",
+  "item.anatomy.lung": "Лёгкое",
+  "item.anatomy.liver": "Печень",
+  "item.anatomy.stomach": "Желудок",
+  "death.attack.anatomy_bleeding": "%1$s истёк кровью",
+  "death.attack.anatomy_bleeding.player": "%1$s истёк кровью, убегая от %2$s",
+  "category.anatomy": "Anatomy",
+  "key.anatomy.kick": "Пинок",
+  "key.anatomy.offhand": "Удар второй рукой / захват (Shift)"
+}
